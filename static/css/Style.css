@@ -1,0 +1,250 @@
+/* Reset and global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Rubik', sans-serif;
+}
+
+body {
+    background-color: #f4f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #003366;
+    color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #00b4d8;
+}
+
+/* Hero Section */
+.hero {
+    padding: 4rem 2rem;
+    background: linear-gradient(to right, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    padding: 0.8rem 2rem;
+    background-color: #03045e;
+    color: white;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #023e8a;
+}
+
+/* Features Section */
+.features {
+    padding: 3rem 2rem;
+    background-color: #fff;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    color: #003366;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.features-grid div {
+    background-color: #f0f8ff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.features-grid div:hover {
+    transform: translateY(-5px);
+}
+
+.features-grid i {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #0077b6;
+}
+
+/* Track Page */
+.tracker {
+    padding: 3rem 2rem;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-radius: 12px;
+    margin-top: 2rem;
+}
+
+.tracker h2 {
+    margin-bottom: 2rem;
+    color: #003366;
+}
+
+.tracker input, .tracker button {
+    padding: 0.75rem;
+    margin: 0.5rem 0;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.tracker button {
+    background-color: #0077b6;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s;
+}
+
+.tracker button:hover {
+    background-color: #023e8a;
+}
+
+.result-box {
+    margin-top: 2rem;
+    background-color: #e9f5ff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.error {
+    color: red;
+    margin-top: 1rem;
+}
+
+/* About & Contact Pages */
+.about, .contact {
+    padding: 3rem 2rem;
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-top: 2rem;
+}
+
+.about h2, .contact h2 {
+    margin-bottom: 1rem;
+    color: #003366;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact input, .contact textarea {
+    padding: 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.contact button {
+    width: fit-content;
+    padding: 0.75rem 1.5rem;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.contact button:hover {
+    background-color: #023e8a;
+}
+
+/* Footer */
+footer {
+    margin-top: 3rem;
+    padding: 1rem 2rem;
+    text-align: center;
+    background-color: #003366;
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tracker input, .tracker button {
+        width: 100%;
+    }
+}

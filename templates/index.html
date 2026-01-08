@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Phone Tracker | Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">PhoneTracker</div>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/track">Track Number</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero blue-theme">
+        <div class="hero-content">
+            <h1>📡 Real-Time Phone Number Tracker</h1>
+            <p>Find location, provider details, and detect spam using smart AI.</p>
+            <a href="/track" class="btn-primary">Start Tracking Now</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>🌟 Why Choose PhoneTracker?</h2>
+        <div class="features-grid">
+            <div><i class="fa-solid fa-globe"></i><p>Global Coverage</p></div>
+            <div><i class="fa-solid fa-robot"></i><p>AI-Powered Spam Detection</p></div>
+            <div><i class="fa-solid fa-map-location-dot"></i><p>Interactive Location Map</p></div>
+            <div><i class="fa-solid fa-lock"></i><p>Privacy-Focused</p></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; PhoneTracker | Built by Akhila</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

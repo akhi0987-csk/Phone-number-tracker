@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phone Tracker | Track</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">PhoneTracker</div>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/track">Track Number</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="tracker">
+        <h2>📱 Track a Phone Number</h2>
+
+        <form action="/track" method="POST">
+            <input type="text" name="number" placeholder="+91xxxxxxxxxx" required />
+            <button type="submit">Track</button>
+        </form>
+
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
+
+        {% if number %}
+        <div class="result-box">
+            <p><strong>📞 Number:</strong> {{ number }}</p>
+            <p><strong>📍 Location:</strong> {{ location }}</p>
+            <p><strong>📶 Provider:</strong> {{ service }}</p>
+            <iframe src="{{ url_for('static', filename=map_file) }}" width="100%" height="450" style="margin-top: 20px;"></iframe>
+        </div>
+        {% endif %}
+    </section>
+
+    <footer>
+        <p>&copy; Phone Tracker | Built by Akhila</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us | Phone Tracker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"> PhoneTracker</div>
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/track">Track</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: akhiladasari422@gmail.com</p>
+    <p>Phone: +91 8328687347</p>
+</section>
+
+  <footer>
+    <p>&copy; PhoneTracker | Built by Akhila</p>
+  </footer>
+</body>
+</html>
